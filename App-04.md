@@ -56,7 +56,7 @@ You may want to use the **StockDemo** class to add more products to the stock to
 6. **Low Stock** print a list of products whose stock levels are low (between 1 and 5)
 8. **Quit** the application     
 
-https://github.com/BNU-CO452/BlueJ-Apps/blob/1045cc97f2044854be4dc25cbf476f09c1764155/app214-stock/requirements.jpg.png
+![Requirements]https://github.com/BNU-CO452/BlueJ-Apps/blob/1045cc97f2044854be4dc25cbf476f09c1764155/app214-stock/requirements.jpg.png
 
 ### Advanced Requirements
 1. **Re-Stock** Re-stock all the low stock items up to a set minimum level
